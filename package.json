@@ -1,0 +1,22 @@
+{
+  "name": "com.golfeadogames.online-suite",
+  "version": "1.0.0",
+  "displayName": "GGOS",
+  "description": "Arquitectura online modular hexagonal (Unity 6 + PurrNet + Relay Agn\u00f3stico + SpacetimeDB 2.x) para juegos cooperativos, Friend Slop y Party Games.",
+  "unity": "6000.0",
+  "author": {
+    "name": "GolfeadoGames"
+  },
+  "samples": [
+    {
+      "displayName": "Plantilla de Adaptador de Bindings SpacetimeDB",
+      "description": "Puente liviano (~60 l\u00edneas) para inyectar los bindings autogenerados del juego en ISpacetimeCoreDriver.",
+      "path": "Samples~/BindingGlueTemplate"
+    },
+    {
+      "displayName": "Plantilla de Driver Tipado PurrVoice",
+      "description": "Adaptador tipado opcional (~70 l\u00edneas) para enlazar directamente dev.purrnet.voice con IPurrVoiceDriver.",
+      "path": "Samples~/PurrVoiceGlueTemplate"
+    }
+  ]
+}

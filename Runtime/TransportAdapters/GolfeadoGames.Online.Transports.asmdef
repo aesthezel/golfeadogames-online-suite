@@ -1,0 +1,40 @@
+{
+  "name": "GolfeadoGames.Online.Transports",
+  "rootNamespace": "GolfeadoGames.Online.Transports",
+  "references": [
+    "GolfeadoGames.Online.Abstractions",
+    "PurrNet.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "ONLINE_USE_PURRNET"
+  ],
+  "versionDefines": [
+    {
+      "name": "dev.purrnet.purrnet",
+      "expression": "1.0.0",
+      "define": "ONLINE_USE_PURRNET"
+    },
+    {
+      "name": "com.unity.services.multiplayer",
+      "expression": "1.0.0",
+      "define": "ONLINE_USE_UNITY_MPS"
+    },
+    {
+      "name": "com.playeveryware.eos",
+      "expression": "1.0.0",
+      "define": "ONLINE_USE_EOS"
+    },
+    {
+      "name": "com.rlabrecque.steamworks.net",
+      "expression": "1.0.0",
+      "define": "ONLINE_USE_STEAM"
+    }
+  ],
+  "noEngineReferences": false
+}

@@ -1,0 +1,60 @@
+{
+  "name": "GolfeadoGames.Online.Bootstrap",
+  "rootNamespace": "GolfeadoGames.Online.Bootstrap",
+  "references": [
+    "GolfeadoGames.Online.Abstractions",
+    "GolfeadoGames.Online.Transports",
+    "GolfeadoGames.Online.PurrNet",
+    "GolfeadoGames.Online.Spacetime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "dev.purrnet.purrnet",
+      "expression": "1.0.0",
+      "define": "ONLINE_USE_PURRNET"
+    },
+    {
+      "name": "com.clockworklabs.spacetimedbsdk",
+      "expression": "2.0.0",
+      "define": "ONLINE_USE_SPACETIMEDB"
+    },
+    {
+      "name": "com.unity.services.multiplayer",
+      "expression": "1.0.0",
+      "define": "ONLINE_USE_UNITY_MPS"
+    },
+    {
+      "name": "com.playeveryware.eos",
+      "expression": "1.0.0",
+      "define": "ONLINE_USE_EOS"
+    },
+    {
+      "name": "com.rlabrecque.steamworks.net",
+      "expression": "1.0.0",
+      "define": "ONLINE_USE_STEAM"
+    },
+    {
+      "name": "dev.purrnet.voice",
+      "expression": "0.1.0",
+      "define": "ONLINE_USE_PURRVOICE"
+    },
+    {
+      "name": "com.adrenak.univoice",
+      "expression": "4.0.0",
+      "define": "ONLINE_USE_UNIVOICE"
+    },
+    {
+      "name": "com.unity.services.vivox",
+      "expression": "16.0.0",
+      "define": "ONLINE_USE_VIVOX"
+    }
+  ],
+  "noEngineReferences": false
+}

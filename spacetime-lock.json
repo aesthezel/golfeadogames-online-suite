@@ -1,0 +1,8 @@
+{
+  "cliVersion": "2.16.3",
+  "runtimeNuGetVersion": "2.16.*",
+  "unitySdkPackageName": "com.clockworklabs.spacetimedbsdk",
+  "unitySdkVersion": "2.0.0",
+  "dotnetSdkVersion": "10.0.100",
+  "notes": "Versiones fijadas para evitar desincronización entre CLI, módulo servidor (.NET 10) y bindings generados en Unity 6."
+}

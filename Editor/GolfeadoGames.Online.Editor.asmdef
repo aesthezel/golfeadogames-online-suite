@@ -1,0 +1,46 @@
+{
+  "name": "GolfeadoGames.Online.Editor",
+  "rootNamespace": "GolfeadoGames.Online.Editor",
+  "references": [
+    "GolfeadoGames.Online.Abstractions",
+    "GolfeadoGames.Online.Bootstrap",
+    "GolfeadoGames.Online.PurrNet"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "dev.purrnet.purrnet",
+      "expression": "1.0.0",
+      "define": "ONLINE_USE_PURRNET"
+    },
+    {
+      "name": "com.clockworklabs.spacetimedbsdk",
+      "expression": "2.0.0",
+      "define": "ONLINE_USE_SPACETIMEDB"
+    },
+    {
+      "name": "dev.purrnet.voice",
+      "expression": "0.1.0",
+      "define": "ONLINE_USE_PURRVOICE"
+    },
+    {
+      "name": "com.adrenak.univoice",
+      "expression": "4.0.0",
+      "define": "ONLINE_USE_UNIVOICE"
+    },
+    {
+      "name": "com.unity.services.vivox",
+      "expression": "16.0.0",
+      "define": "ONLINE_USE_VIVOX"
+    }
+  ],
+  "noEngineReferences": false
+}

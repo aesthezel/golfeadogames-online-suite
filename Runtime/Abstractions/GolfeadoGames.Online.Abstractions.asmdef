@@ -1,0 +1,14 @@
+{
+  "name": "GolfeadoGames.Online.Abstractions",
+  "rootNamespace": "GolfeadoGames.Online.Abstractions",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

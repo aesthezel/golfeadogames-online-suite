@@ -1,0 +1,24 @@
+{
+  "name": "GolfeadoGames.Online.Spacetime",
+  "rootNamespace": "GolfeadoGames.Online.Spacetime",
+  "references": [
+    "GolfeadoGames.Online.Abstractions"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "ONLINE_USE_SPACETIMEDB"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.clockworklabs.spacetimedbsdk",
+      "expression": "2.0.0",
+      "define": "ONLINE_USE_SPACETIMEDB"
+    }
+  ],
+  "noEngineReferences": false
+}

@@ -1,0 +1,26 @@
+# .NET / SpacetimeDB ServerSubmodules~ build artifacts
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.pidb
+*.pdb
+*.mdb
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Unity temp / local files if opened directly
+Library/
+Temp/
+Logs/
+UserSettings/
+MemoryCaptures/
+*.csproj
+*.sln
+!ServerSubmodules~/GolfeadoGames.Online.ServerSubmodules.sln
+!ServerSubmodules~/**/*.csproj

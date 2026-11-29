@@ -1,0 +1,35 @@
+{
+  "name": "GolfeadoGames.Online.PurrNet",
+  "rootNamespace": "GolfeadoGames.Online.PurrNet",
+  "references": [
+    "GolfeadoGames.Online.Abstractions",
+    "PurrNet.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "ONLINE_USE_PURRNET"
+  ],
+  "versionDefines": [
+    {
+      "name": "dev.purrnet.purrnet",
+      "expression": "1.0.0",
+      "define": "ONLINE_USE_PURRNET"
+    },
+    {
+      "name": "dev.purrnet.voice",
+      "expression": "0.1.0",
+      "define": "ONLINE_USE_PURRVOICE"
+    },
+    {
+      "name": "com.adrenak.univoice",
+      "expression": "4.0.0",
+      "define": "ONLINE_USE_UNIVOICE"
+    }
+  ],
+  "noEngineReferences": false
+}
